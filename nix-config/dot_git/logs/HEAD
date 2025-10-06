@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 bd2411af681d467c62d08a72f9711ee96a0c061e Ssnibles <joshua.breite@gmail.com> 1759785501 +1300	commit (initial): refactor: modularize home-manager, remove pkgs/
+bd2411af681d467c62d08a72f9711ee96a0c061e beae684b67a19dbf1f039b962c21f79199923156 Ssnibles <joshua.breite@gmail.com> 1759786294 +1300	commit: fix: enable home-manager backup on conflict
+beae684b67a19dbf1f039b962c21f79199923156 0000000000000000000000000000000000000000 Ssnibles <joshua.breite@gmail.com> 1759786762 +1300	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 beae684b67a19dbf1f039b962c21f79199923156 Ssnibles <joshua.breite@gmail.com> 1759786762 +1300	Branch: renamed refs/heads/master to refs/heads/main
+beae684b67a19dbf1f039b962c21f79199923156 0000000000000000000000000000000000000000 Ssnibles <joshua.breite@gmail.com> 1759786767 +1300	Branch: renamed refs/heads/main to refs/heads/main
+beae684b67a19dbf1f039b962c21f79199923156 beae684b67a19dbf1f039b962c21f79199923156 Ssnibles <joshua.breite@gmail.com> 1759786767 +1300	Branch: renamed refs/heads/main to refs/heads/main
+beae684b67a19dbf1f039b962c21f79199923156 0000000000000000000000000000000000000000 Ssnibles <joshua.breite@gmail.com> 1759786993 +1300	Branch: renamed refs/heads/main to refs/heads/main
+beae684b67a19dbf1f039b962c21f79199923156 beae684b67a19dbf1f039b962c21f79199923156 Ssnibles <joshua.breite@gmail.com> 1759786993 +1300	Branch: renamed refs/heads/main to refs/heads/main
+beae684b67a19dbf1f039b962c21f79199923156 0000000000000000000000000000000000000000 Ssnibles <joshua.breite@gmail.com> 1759787041 +1300	Branch: renamed refs/heads/main to refs/heads/main
+beae684b67a19dbf1f039b962c21f79199923156 beae684b67a19dbf1f039b962c21f79199923156 Ssnibles <joshua.breite@gmail.com> 1759787041 +1300	Branch: renamed refs/heads/main to refs/heads/main

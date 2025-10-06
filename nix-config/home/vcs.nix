@@ -1,0 +1,10 @@
+# home/vcs.nix
+{ config, pkgs, ... }:
+
+{
+  programs.git = {
+    enable = true;
+    userName = "Ssnibles";
+    userEmail = "joshua.breite@gmail.com";
+  };
+}
